@@ -3,6 +3,13 @@ import './HomePage.css'
 import { products } from '../../startin-code/data/products'
 
 export function HomePage() {
+
+    async function loadProducts () {
+    const response = await fetch('http://localhost:3000/api/products');
+    const data = await response.json();
+    console.log(data);
+    }
+    loadProducts();
     return (
         <>
             <Header />
