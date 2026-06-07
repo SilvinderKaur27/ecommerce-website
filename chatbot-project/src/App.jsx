@@ -25,7 +25,7 @@ function App() {
           id: 'id4'
         }]);
         return (
-          <div className="app-container">
+          <div classNameName="app-container">
                 
                 <ChatMessages
                   chatMessages={chatMessages}                

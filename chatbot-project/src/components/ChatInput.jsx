@@ -36,16 +36,16 @@ export function ChatInput({ chatMessages, setChatMessages }) {
 
         }
         return (
-          <div className="chat-input-container">
+          <div classNameName="chat-input-container">
             <input 
               placeholder="Send a message to Chatbot" size="30"
               onChange={saveInputText}
               value={inputText}
-              className="input-box"
+              classNameName="input-box"
             />
             <button 
               onClick={sendMessage}
-              className="send-button"
+              classNameName="send-button"
 
             >Send</button>
           </div>

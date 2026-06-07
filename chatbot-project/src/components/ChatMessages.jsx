@@ -12,7 +12,7 @@ export function ChatMessages({ chatMessages }){
           }
         }, [chatMessages]);
         return (
-          <div className="chat-messages-container"
+          <div classNameName="chat-messages-container"
           ref={chatMessagesRef}         
           >
             
