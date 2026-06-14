@@ -4,7 +4,7 @@ import { formatMoney } from '../../utils/money'
 
 export function Product({ product, loadCart }) {
 
-    const [quantity, setQuantity] = useState();
+    const [quantity, setQuantity] = useState(1);
 
     const addToCart = async () => {
         await axios.post('/api/cart-items', {
@@ -66,7 +66,8 @@ export function Product({ product, loadCart }) {
                 Added
             </div>
 
-            <button className="add-to-cart-button button-primary" onClick={addToCart}>
+            <button className="add-to-cart-button button-primary" 
+            data-testid="add-to-cart-button" onClick={addToCart}>
                 Add to Cart
             </button>
         </div>
